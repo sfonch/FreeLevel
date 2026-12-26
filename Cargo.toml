@@ -1,0 +1,12 @@
+[package]
+name = "freelevel"
+version = "0.1.6"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nice-plug = "0.4.2"
+nice-plug-egui = "0.6.0"
+egui = { version = "0.37", features = ["default_fonts"] }
